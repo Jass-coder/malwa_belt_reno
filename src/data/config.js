@@ -1,0 +1,6 @@
+export const WHATSAPP_NUMBER = '13654403466'
+export const PHONE_DISPLAY = '+1 (365) 440-3466'
+export const PHONE_TEL = '+13654403466'
+export const INSTAGRAM_HANDLE = '@malwabeltrenovations'
+export const INSTAGRAM_URL = 'https://www.instagram.com/malwabeltrenovations/'
+export const SERVICE_AREA = 'Greater Toronto Area, Ontario, Canada'

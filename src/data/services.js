@@ -1,0 +1,38 @@
+export const services = [
+  {
+    id: 'kitchen',
+    title: 'Kitchen Renovation',
+    strapline: 'Design. Build. Upgrade.',
+    description: 'Bring the heart of your home closer to how you want to live. From an updated footprint to a full kitchen transformation, we help coordinate the details and deliver a polished finish.',
+    includes: ['Custom cabinetry', 'Countertops and backsplash', 'Fixtures and upgrades', 'Professional installation'],
+    image: '/projects/oak-kitchen/project.jpg',
+    alt: 'Sample kitchen renovation with wood cabinetry',
+  },
+  {
+    id: 'bathroom',
+    title: 'Bathroom Renovation',
+    strapline: 'Modern. Functional. Stylish.',
+    description: 'Create a bathroom that feels considered and works beautifully day to day. We bring the finishes, fixtures and installation together for a complete, cohesive space.',
+    includes: ['Full renovation', 'Tile and flooring', 'Fixtures and finishes', 'Professional installation'],
+    image: '/projects/spa-bathroom/project.jpg',
+    alt: 'Sample bathroom renovation with modern tile and fixtures',
+  },
+  {
+    id: 'basement',
+    title: 'Legal Basement Renovation',
+    strapline: 'Living space. Property value. Rental income.',
+    description: 'Make more of the space you already have. We plan and finish basements with attention to the layout, services and safe access required for a functional lower level.',
+    includes: ['Code-compliant design', 'Layout and finishing', 'Electrical, plumbing and HVAC', 'Safe and proper access'],
+    image: '/projects/legal-basement/project.jpg',
+    alt: 'Sample finished basement living space',
+  },
+  {
+    id: 'flooring',
+    title: 'Tiling & Flooring',
+    strapline: 'Install. Replace. Upgrade.',
+    description: 'Give a room a fresh foundation with flooring that suits your style and daily routine. We install a range of materials with a focus on clean lines and lasting results.',
+    includes: ['Floor and wall tiling', 'Hardwood and laminate', 'Vinyl and engineered flooring', 'Custom patterns and finishes'],
+    image: '/projects/herringbone-floor/project.jpg',
+    alt: 'Sample tile and flooring project',
+  },
+]
